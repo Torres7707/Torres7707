@@ -28,6 +28,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+[![Torres7707 的小镇](https://commit-town-beta.vercel.app/u/Torres7707/town.svg)](https://commit-town-beta.vercel.app/u/Torres7707)
 
 
 **Coding time last week...**  
