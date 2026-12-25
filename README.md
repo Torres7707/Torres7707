@@ -8,7 +8,7 @@
 
 <img align='right' src="https://profile-counter.glitch.me/Torres7707/count.svg" alt="访客数量"/>
 
-Hello, My name is Dong, you can also call me Torres (My favorite football player)! :smiley: <br>
+Hello, I am Torres! :smiley: <br>
 Im **Front-end Developer**. ... :wink: <br>
 Im *Intrested* in **solving problems**. :heart: <br>
 You Can **Contact** Me by My **Gmail** Account Below :facepunch: <br>
